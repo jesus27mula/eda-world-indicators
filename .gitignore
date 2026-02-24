@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtualenv
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Si quieres versionar las figuras, comenta estas 2 líneas
+# reports/figures/
+# data/processed/
